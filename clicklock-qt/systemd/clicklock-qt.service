@@ -1,0 +1,14 @@
+[Unit]
+Description=ClickLock Qt mouse remapping and click-lock service
+After=systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStartPre=/usr/bin/sleep 10
+ExecStart=/usr/bin/clicklock-qt-daemon /etc/clicklock-qt.conf
+Restart=on-failure
+RestartSec=2
+User=root
+
+[Install]
+WantedBy=multi-user.target

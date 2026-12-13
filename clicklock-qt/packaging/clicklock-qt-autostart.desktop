@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ClickLock Qt
+Comment=Start the ClickLock Qt tray icon at login
+Exec=/usr/bin/clicklock-qt
+Icon=input-mouse
+Terminal=false
+StartupNotify=false
+X-KDE-autostart-after=panel

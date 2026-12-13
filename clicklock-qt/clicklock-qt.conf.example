@@ -1,0 +1,8 @@
+# Physical button mapping: 272 = BTN_LEFT, 273 = BTN_RIGHT
+physical_left=273
+physical_right=272
+# 0 = automatically follow whichever physical button is mapped to Left click.
+# Or use 272 for physical left, 273 for physical right.
+clicklock_button=0
+# Hold duration in milliseconds
+hold_ms=500
