@@ -6,8 +6,7 @@ USE AT YOUR OWN DISCRECION! I make no guarantees this will work on your system.
 
 Build on Arch Linux / CachyOS:
 
-sudo pacman -S --needed base-devel cmake qt6-base pkgconf systemd-libs polkit
-makepkg -si
+sudo pacman -S --needed base-devel cmake qt6-base pkgconf systemd-libs polkit and use makepkg -si
 
 Use the GUI's Start/Stop controls. Settings are remembered in your desktop user profile and written to `/etc/clicklock-qt.conf` when you apply them. The tray icon offers Open, Start, Stop, and Quit. Closing the window hides it in the tray; choose Quit from the tray menu to exit. The GUI uses `pkexec` for privileged service/configuration changes; install and enable a polkit authentication agent in your desktop session. The boot checkbox enables/disables the system service through systemd.
 
